@@ -1,0 +1,55 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Hosting Quito y alojamiento web Ecuador"
+  description="Hosting Quito para empresas y profesionales que buscan soporte en espanol, cPanel y migracion gratis."
+  canonicalPath="/hosting-quito"
+>
+  <article>
+    <section class="section section--white">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="h1">Hosting en Quito para empresas y emprendedores</h1>
+          <p class="lead">
+            Ofrecemos alojamiento web para proyectos en Quito con soporte local en espanol y soluciones para
+            sitios corporativos, WordPress y comercio electronico.
+          </p>
+          <p style="color: var(--color-text-muted)">
+            Evalua planes de hosting, reseller, VPS y dominios en Ecuador desde una sola plataforma.
+          </p>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+            <a class="btn btn--primary" href="/alojamiento-web-ecuador">Ver alojamiento web Ecuador</a>
+            <a class="btn btn--secondary" href="/contacto">Contactar ventas</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/hosting-ecuador.svg" alt="Servicio de hosting para negocios en Quito" width="1200" height="720" loading="eager" />
+        </figure>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.95fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+</style>

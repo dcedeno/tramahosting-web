@@ -1,0 +1,48 @@
+---
+import Layout from '@/layouts/Layout.astro';
+
+const posts = [
+  {
+    title: 'Mejor hosting en Ecuador 2026: comparativa completa',
+    excerpt: 'Guia para elegir entre hosting compartido, WordPress, reseller y VPS segun tipo de proyecto.',
+  },
+  {
+    title: 'Como migrar tu sitio web a Tramahosting gratis',
+    excerpt: 'Checklist practica para mover archivos, base de datos, correo y DNS sin perder posicionamiento.',
+  },
+  {
+    title: 'Hosting compartido o VPS en Ecuador: cual elegir',
+    excerpt: 'Diferencias de costo, rendimiento y control para tomar una decision informada.',
+  },
+  {
+    title: 'Registro de dominio .ec: precios y consejos',
+    excerpt: 'Cuando conviene usar .ec, que validar antes de comprar y buenas practicas de renovacion.',
+  },
+];
+---
+
+<Layout
+  title="Blog de hosting en Ecuador"
+  description="Blog de Tramahosting con guias de hosting Ecuador, WordPress, VPS, dominios .ec y consejos para crecer online."
+  canonicalPath="/blog"
+>
+  <article class="section section--white">
+    <div class="container">
+      <p class="eyebrow">Recursos</p>
+      <h1 class="h1">Blog de hosting y alojamiento web en Ecuador</h1>
+      <p class="lead" style="max-width: 56ch">
+        Publicaremos contenido para resolver dudas frecuentes y sobre hosting y sitio web en Ecuador.
+      </p>
+      <div class="card-grid" style="margin-top: 1.5rem">
+        {
+          posts.map((post) => (
+            <article class="card">
+              <h2 class="h2" style="font-size: 1.2rem">{post.title}</h2>
+              <p style="margin: 0.5rem 0 0; color: var(--color-text-muted)">{post.excerpt}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </article>
+</Layout>

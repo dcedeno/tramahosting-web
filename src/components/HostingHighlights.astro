@@ -9,10 +9,6 @@ const blocks = [
     text: 'Diseño de red y redundancia acorde a estándares del sector. El detalle exacto (SLA) figura en su contrato o pedido.',
   },
   {
-    title: 'Relación a largo plazo',
-    text: 'Sin ataduras innecesarias: renueve o ajuste planes según necesite, con transparencia en facturación WHMCS.',
-  },
-  {
     title: 'Respuesta a tickets',
     text: 'Atención por departamentos en el centro de soporte. Tiempos orientativos según complejidad y cola.',
   },
@@ -40,6 +36,42 @@ const blocks = [
           <p class="highlight__text">{b.text}</p>
         </article>
       ))}
+    </div>
+  </div>
+</section>
+
+<section class="section section--muted" aria-labelledby="landing-heading">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Guías de compra</p>
+      <h2 id="landing-heading" class="h2">Encuentra el servicio ideal para tu proyecto</h2>
+      <p class="lead">Accede a páginas especializadas por necesidad con información clara según tu necesidad de Hosting en Ecuador.</p>
+    </div>
+    <div class="landing-grid">
+      <a class="landing-card" href="/alojamiento-web-ecuador">
+        <strong>Alojamiento web Ecuador</strong>
+        <span>Planes para pymes, ecommerce y proyectos corporativos.</span>
+      </a>
+      <a class="landing-card" href="/hosting-wordpress-ecuador">
+        <strong>Hosting WordPress Ecuador</strong>
+        <span>Optimización para WordPress y WooCommerce.</span>
+      </a>
+      <a class="landing-card" href="/reseller-hosting-ecuador">
+        <strong>Reseller hosting Ecuador</strong>
+        <span>Revende hosting con cuentas cPanel y marca propia.</span>
+      </a>
+      <a class="landing-card" href="/vps-ecuador">
+        <strong>Servidor VPS Ecuador</strong>
+        <span>Más control y recursos para aplicaciones exigentes.</span>
+      </a>
+      <a class="landing-card" href="/registro-dominios-ecuador">
+        <strong>Registro de dominios Ecuador</strong>
+        <span>Dominios .ec, .com y extensiones globales.</span>
+      </a>
+      <a class="landing-card" href="/transferencia-gratis">
+        <strong>Migración gratis</strong>
+        <span>Cambia de proveedor con acompañamiento técnico.</span>
+      </a>
     </div>
   </div>
 </section>
@@ -86,5 +118,50 @@ const blocks = [
     font-size: 0.92rem;
     color: var(--color-text-muted);
     line-height: 1.55;
+  }
+
+  .landing-grid {
+    display: grid;
+    gap: 0.9rem;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 800px) {
+    .landing-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1120px) {
+    .landing-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .landing-card {
+    display: grid;
+    gap: 0.35rem;
+    padding: 1rem 1.1rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    background: var(--color-white);
+    text-decoration: none;
+    color: inherit;
+    box-shadow: var(--shadow);
+  }
+
+  .landing-card strong {
+    color: var(--color-primary);
+  }
+
+  .landing-card span {
+    color: var(--color-text-muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+
+  .landing-card:hover {
+    border-color: color-mix(in srgb, var(--color-secondary-container) 55%, var(--color-border));
+    transform: translateY(-1px);
   }
 </style>

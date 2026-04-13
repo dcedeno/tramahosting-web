@@ -1,0 +1,17 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#F5FAFF"/>
+  <rect x="120" y="100" width="960" height="520" rx="28" fill="#FFFFFF"/>
+  <rect x="120" y="100" width="960" height="520" rx="28" stroke="#D5E9FF" stroke-width="4"/>
+  <rect x="190" y="185" width="250" height="150" rx="18" fill="#E8F4FF"/>
+  <rect x="475" y="185" width="250" height="150" rx="18" fill="#E8F4FF"/>
+  <rect x="760" y="185" width="250" height="150" rx="18" fill="#E8F4FF"/>
+  <rect x="190" y="385" width="250" height="150" rx="18" fill="#E8F4FF"/>
+  <rect x="475" y="385" width="250" height="150" rx="18" fill="#E8F4FF"/>
+  <rect x="760" y="385" width="250" height="150" rx="18" fill="#001B4D"/>
+  <path d="M218 260H412" stroke="#2DBCFE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M503 260H697" stroke="#2DBCFE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M788 260H982" stroke="#2DBCFE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M218 460H412" stroke="#2DBCFE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M503 460H697" stroke="#2DBCFE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M826 460L865 500L947 418" stroke="#2DBCFE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

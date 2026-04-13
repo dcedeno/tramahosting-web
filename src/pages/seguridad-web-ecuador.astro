@@ -1,0 +1,51 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Seguridad web y certificado SSL Ecuador"
+  description="Servicio de seguridad web en Ecuador con certificado SSL basico. Precio publicado: $76.00/anual mas costo de instalacion."
+  canonicalPath="/seguridad-web-ecuador"
+>
+  <article class="section section--white">
+    <div class="container container--narrow">
+      <p class="eyebrow">Seguridad</p>
+      <h1 class="h1">Seguridad web en Ecuador con certificado SSL</h1>
+      <p class="lead">
+        Protege la informacion de tus visitantes y mejora la confianza de tu sitio con certificado SSL para
+        cifrado HTTPS.
+      </p>
+      <article class="card plan">
+        <h2 class="h2" style="font-size: 1.2rem">Certificado SSL (Basico)</h2>
+        <p class="plan__price">$76.00/anual</p>
+        <p class="plan__note">$76.00 costo de instalacion.</p>
+      </article>
+      <div class="actions">
+        <a class="btn btn--primary" href="https://tramahosting.com/soporte/cart.php?gid=8" target="_blank" rel="noopener noreferrer">Comprar SSL</a>
+        <a class="btn btn--secondary" href="/contacto">Solicitar asesoria</a>
+      </div>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .plan {
+    margin-top: 1.25rem;
+  }
+  .plan__price {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin: 0.35rem 0 0.4rem;
+  }
+  .plan__note {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+  .actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
+</style>

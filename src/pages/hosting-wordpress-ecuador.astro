@@ -1,0 +1,75 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Hosting WordPress Ecuador optimizado"
+  description="Hosting WordPress Ecuador con cPanel, SSL y soporte en espanol. Ideal para blogs, sitios corporativos y tiendas WooCommerce."
+  canonicalPath="/hosting-wordpress-ecuador"
+>
+  <article>
+    <section class="section section--white">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">WordPress en Ecuador</p>
+          <h1 class="h1">Hosting para WordPress en Ecuador con soporte local</h1>
+          <p class="lead">
+            Publica y escala tu sitio con un servicio pensado para WordPress y WooCommerce. Gestionas todo desde
+            cPanel con respaldo del equipo de soporte local.
+          </p>
+          <ul class="check-list" style="margin: 1rem 0 1.5rem">
+            <li>Instalacion y administracion sencilla desde panel.</li>
+            <li>SSL y configuraciones estables para ecommerce y contenido.</li>
+            <li>Migracion gratis desde otro proveedor compatible.</li>
+          </ul>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+            <a class="btn btn--primary" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Contratar hosting WordPress</a>
+            <a class="btn btn--secondary" href="/alojamiento-web-ecuador">Ver alojamiento web Ecuador</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/wordpress-hosting.svg" alt="Hosting WordPress en Ecuador para sitios de alto rendimiento" width="1200" height="720" loading="eager" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container container--narrow cta-panel">
+        <h2 class="h2">Lanza tu web WordPress con soporte en espanol</h2>
+        <p>Activa tu plan y recibe ayuda para migrar WordPress sin interrupciones criticas.</p>
+        <a class="btn btn--primary btn--lg" href="/transferencia-gratis">Solicitar migracion WordPress</a>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.95fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+
+  .cta-panel {
+    text-align: center;
+  }
+
+  .cta-panel p {
+    color: var(--color-text-muted);
+    margin-bottom: 1rem;
+  }
+</style>

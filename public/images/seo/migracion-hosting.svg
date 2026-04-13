@@ -1,0 +1,15 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#F3F9FF"/>
+  <rect x="130" y="170" width="360" height="380" rx="24" fill="#FFFFFF" stroke="#D6EAFF" stroke-width="4"/>
+  <rect x="710" y="170" width="360" height="380" rx="24" fill="#001B4D"/>
+  <rect x="182" y="235" width="256" height="32" rx="8" fill="#E8F4FF"/>
+  <rect x="182" y="286" width="188" height="26" rx="8" fill="#E8F4FF"/>
+  <rect x="182" y="329" width="226" height="26" rx="8" fill="#E8F4FF"/>
+  <rect x="182" y="372" width="210" height="26" rx="8" fill="#E8F4FF"/>
+  <rect x="765" y="235" width="245" height="32" rx="8" fill="#12346F"/>
+  <rect x="765" y="286" width="210" height="26" rx="8" fill="#12346F"/>
+  <rect x="765" y="329" width="240" height="26" rx="8" fill="#12346F"/>
+  <rect x="765" y="372" width="194" height="26" rx="8" fill="#12346F"/>
+  <path d="M520 360H690" stroke="#2DBCFE" stroke-width="16" stroke-linecap="round"/>
+  <path d="M644 312L690 360L644 408" stroke="#2DBCFE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,75 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="VPS Ecuador: servidor virtual privado"
+  description="Servidor VPS Ecuador con recursos dedicados, escalado flexible y soporte en espanol. Ideal para ecommerce, APIs y proyectos de alto trafico."
+  canonicalPath="/vps-ecuador"
+>
+  <article>
+    <section class="section section--white">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Infraestructura escalable</p>
+          <h1 class="h1">Servidor VPS en Ecuador para proyectos exigentes</h1>
+          <p class="lead">
+            Un VPS Ecuador te da mayor autonomia que el hosting compartido: mejor aislamiento de recursos, acceso
+            avanzado y configuraciones adaptadas a tu stack.
+          </p>
+          <ul class="check-list" style="margin: 1rem 0 1.5rem">
+            <li>Escalado de CPU y RAM segun crecimiento del negocio.</li>
+            <li>Ideal para tiendas online, sistemas internos y apps de alto trafico.</li>
+            <li>Acompanamiento tecnico en la configuracion inicial.</li>
+          </ul>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+            <a class="btn btn--primary" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Solicitar VPS</a>
+            <a class="btn btn--secondary" href="/hosting">Ver comparativa completa</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/vps-ecuador.svg" alt="Infraestructura de servidor VPS en Ecuador" width="1200" height="720" loading="eager" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container container--narrow cta-panel">
+        <h2 class="h2">Necesitas rendimiento constante para tu aplicacion</h2>
+        <p>Solicita una recomendacion de VPS en Ecuador y define recursos segun trafico real.</p>
+        <a class="btn btn--primary btn--lg" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Hablar con ventas tecnicas</a>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.95fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+
+  .cta-panel {
+    text-align: center;
+  }
+
+  .cta-panel p {
+    color: var(--color-text-muted);
+    margin-bottom: 1rem;
+  }
+</style>

@@ -1,0 +1,75 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Reseller hosting Ecuador con cPanel"
+  description="Reseller hosting Ecuador para agencias y emprendedores. Revende alojamiento web con cuentas cPanel y soporte local en espanol."
+  canonicalPath="/reseller-hosting-ecuador"
+>
+  <article>
+    <section class="section section--white">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Fortaleza Tramahosting</p>
+          <h1 class="h1">Reseller hosting Ecuador con cPanel y marca propia</h1>
+          <p class="lead">
+            El reseller hosting Ecuador es ideal para agencias de diseno web, freelancers y empresas que desean
+            vender hosting con su identidad comercial.
+          </p>
+          <ul class="check-list" style="margin: 1rem 0 1.5rem">
+            <li>Cuentas cPanel individuales para cada cliente final.</li>
+            <li>Modelo white-label para operar con tu propia marca.</li>
+            <li>Escala desde pocos clientes hasta una cartera de alto volumen.</li>
+          </ul>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+            <a class="btn btn--primary" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Ver planes reseller</a>
+            <a class="btn btn--secondary" href="/transferencia-gratis">Migrar clientes gratis</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/reseller-hosting.svg" alt="Panel reseller hosting con cuentas cPanel" width="1200" height="720" loading="eager" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container container--narrow cta-panel">
+        <h2 class="h2">Empieza a vender hosting en Ecuador con tu marca</h2>
+        <p>Solicita informacion comercial y elige un plan revendedor ajustado al numero de clientes.</p>
+        <a class="btn btn--primary btn--lg" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Quiero revender hosting</a>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.95fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+
+  .cta-panel {
+    text-align: center;
+  }
+
+  .cta-panel p {
+    color: var(--color-text-muted);
+    margin-bottom: 1rem;
+  }
+</style>

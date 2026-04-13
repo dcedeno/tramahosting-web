@@ -66,6 +66,74 @@ const products = [
     ],
   },
 ];
+
+const whmcsCatalog = [
+  {
+    name: 'Hosting Economico',
+    price: '$65.00/yr',
+    items: ['20000 Mb espacio en disco', '10 cuentas de correo'],
+    href: 'https://tramahosting.com/soporte/cart.php',
+  },
+  {
+    name: 'Reseller Multidominio Platino',
+    price: '$12.99/mo',
+    items: [
+      '5 dominios',
+      '20 GB espacio total',
+      'Ilimitadas cuentas de mail',
+      '1 TB transferencia mensual',
+      'Respaldo diarios, semanal y mensuales',
+      'Servidores con discos SSD',
+      'Certificados SSL incluidos',
+    ],
+    href: 'https://tramahosting.com/soporte/cart.php',
+  },
+  {
+    name: 'Hosting Corporate',
+    price: '$75.00/yr',
+    items: [
+      'Servidor 100Gb de espacio',
+      '50 cuentas de email',
+      '3 dominios',
+      'PHP-MYSQL',
+      'Ideal para empresas de tamano medio',
+      'Respaldo diarios, semanal y mensuales',
+      'Servidores con discos SSD NVMe',
+      'Certificados SSL incluidos',
+    ],
+    href: 'https://tramahosting.com/soporte/cart.php',
+  },
+  {
+    name: 'Hosting Bigsur',
+    price: '$100.00/yr',
+    items: [
+      'Servidor 300Gb de espacio',
+      'Ilimitadas cuentas de email',
+      '10 dominios',
+      'PHP-MYSQL',
+      'Ideal para empresas de tamano medio/grande',
+      'Respaldo diarios, semanal y mensuales',
+      'Servidores con discos SSD NVMe',
+      'Certificados SSL incluidos',
+    ],
+    href: 'https://tramahosting.com/soporte/cart.php',
+  },
+  {
+    name: 'VPS Basico',
+    price: '$50.00/mo',
+    items: [
+      '80 GB almacenamiento',
+      '1 TB transferencia mensual',
+      '12GB',
+      'Hardware RAID 10',
+      'CentOS 7 operating system',
+      '1 IP address',
+      'Fastest drives in the industry',
+      'Unlimited domains and user accounts',
+    ],
+    href: 'https://tramahosting.com/soporte/cart.php?gid=6',
+  },
+];
 ---
 
 <Layout
@@ -161,6 +229,50 @@ const products = [
         </p>
       </div>
     </section>
+
+    <section class="section section--muted" aria-labelledby="catalogo-heading">
+      <div class="container">
+        <h2 id="catalogo-heading" class="h2 section-head" style="text-align: center; margin-bottom: 0.5rem">
+          Catalogo actual publicado en WHMCS
+        </h2>
+        <p class="lead" style="text-align: center; margin-inline: auto; max-width: 56ch; margin-bottom: 1.5rem">
+          Productos y texto comercial tomados del area de pedidos actual. Puede ir directo al checkout desde
+          cada boton.
+        </p>
+        <div class="catalog-grid">
+          {whmcsCatalog.map((item) => (
+            <article class="card catalog-card">
+              <h3>{item.name}</h3>
+              <p class="catalog-card__price">{item.price}</p>
+              <ul class="check-list">
+                {item.items.map((point) => (
+                  <li>{point}</li>
+                ))}
+              </ul>
+              <a class="btn btn--secondary" href={item.href} target="_blank" rel="noopener noreferrer">
+                Pedir ahora
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="otros-servicios">
+      <div class="container">
+        <h2 id="otros-servicios" class="h2 section-head" style="text-align: center; margin-bottom: 1rem">
+          Otras lineas de servicio
+        </h2>
+        <div class="catalog-links">
+          <a class="card" href="/streaming-radio-ecuador"><strong>Streaming de radio</strong><p>Plan Streaming de Audio desde $12.00/mes.</p></a>
+          <a class="card" href="/seguridad-web-ecuador"><strong>Seguridad web</strong><p>Certificado SSL (Basico) con costo de instalacion.</p></a>
+          <a class="card" href="/correo-electronico-empresarial"><strong>Correo electronico</strong><p>Planes de negocios desde $0.66/mes.</p></a>
+          <a class="card" href="/registro-transferencia-dominios"><strong>Dominios</strong><p>Registro y transferencia de .com, .ec y mas.</p></a>
+          <a class="card" href="/mailing-transaccional-ecuador"><strong>Mailing transaccional</strong><p>Envios masivos y notificaciones de negocio.</p></a>
+          <a class="card" href="/bots-inteligencia-artificial"><strong>Bots de IA</strong><p>Automatizacion de soporte y ventas.</p></a>
+        </div>
+      </div>
+    </section>
   </article>
 </Layout>
 
@@ -247,6 +359,56 @@ const products = [
   .compare-note {
     margin: 1rem 0 0;
     font-size: 0.8125rem;
+    color: var(--color-text-muted);
+  }
+
+  .catalog-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 900px) {
+    .catalog-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .catalog-card h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--color-primary);
+  }
+
+  .catalog-card__price {
+    margin: 0.35rem 0 0.8rem;
+    font-weight: 800;
+    font-size: 1.1rem;
+  }
+
+  .catalog-card .check-list {
+    margin-bottom: 1rem;
+  }
+
+  .catalog-links {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 900px) {
+    .catalog-links {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .catalog-links .card {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .catalog-links .card p {
+    margin: 0.5rem 0 0;
     color: var(--color-text-muted);
   }
 </style>

@@ -1,0 +1,16 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#F4F9FF"/>
+  <circle cx="430" cy="360" r="215" fill="#001B4D"/>
+  <ellipse cx="430" cy="360" rx="215" ry="85" stroke="#2DBCFE" stroke-width="10"/>
+  <ellipse cx="430" cy="360" rx="130" ry="215" stroke="#2DBCFE" stroke-width="10"/>
+  <circle cx="430" cy="360" r="215" stroke="#2DBCFE" stroke-width="10"/>
+  <rect x="680" y="210" width="360" height="70" rx="16" fill="#FFFFFF" stroke="#D6EAFF" stroke-width="4"/>
+  <rect x="680" y="315" width="360" height="70" rx="16" fill="#FFFFFF" stroke="#D6EAFF" stroke-width="4"/>
+  <rect x="680" y="420" width="360" height="70" rx="16" fill="#FFFFFF" stroke="#D6EAFF" stroke-width="4"/>
+  <rect x="715" y="238" width="80" height="16" rx="8" fill="#2DBCFE"/>
+  <rect x="825" y="238" width="180" height="16" rx="8" fill="#E8F4FF"/>
+  <rect x="715" y="343" width="80" height="16" rx="8" fill="#2DBCFE"/>
+  <rect x="825" y="343" width="180" height="16" rx="8" fill="#E8F4FF"/>
+  <rect x="715" y="448" width="80" height="16" rx="8" fill="#2DBCFE"/>
+  <rect x="825" y="448" width="180" height="16" rx="8" fill="#E8F4FF"/>
+</svg>

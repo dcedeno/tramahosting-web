@@ -1,0 +1,145 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Alojamiento web Ecuador: planes de hosting"
+  description="Alojamiento web en Ecuador con cPanel, SSL y soporte local en espanol. Compare planes de hosting barato Ecuador, WordPress, VPS y reseller."
+  canonicalPath="/alojamiento-web-ecuador"
+>
+  <article>
+    <section class="section section--white" aria-labelledby="hosting-ec">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Hosting Ecuador</p>
+          <h1 id="hosting-ec" class="h1">Alojamiento web en Ecuador para crecer con soporte local</h1>
+          <p class="lead" style="max-width: 58ch">
+            En Tramahosting ofrecemos hosting web Ecuador con atencion en espanol, migracion gratis y planes
+            para sitios corporativos, ecommerce y WordPress. Si buscas comprar hosting Ecuador con una empresa
+            local, aqui encuentras opciones claras y escalables.
+          </p>
+          <div class="actions">
+            <a class="btn btn--primary btn--lg" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Ver planes y contratar</a>
+            <a class="btn btn--ghost btn--lg" href="/hosting">Comparar todos los productos</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/hosting-ecuador.svg" alt="Panel de alojamiento web en Ecuador con verificacion activa" loading="eager" width="1200" height="720" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="motivos-heading">
+      <div class="container container--narrow">
+        <h2 id="motivos-heading" class="h2">Por que elegir nuestro hosting en Ecuador</h2>
+        <ul class="check-list">
+          <li>Soporte local en espanol para resolver incidencias comerciales y tecnicas.</li>
+          <li>cPanel y herramientas conocidas para administrar correo, archivos y bases de datos.</li>
+          <li>Migracion de sitio web sin costo para nuevas cuentas elegibles.</li>
+          <li>Opciones para hosting barato Ecuador, revendedor y servidores VPS.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="faq-heading">
+      <div class="container container--narrow">
+        <h2 id="faq-heading" class="h2">Preguntas frecuentes sobre alojamiento web Ecuador</h2>
+        <div class="faq-grid">
+          <article class="card">
+            <h3>Que incluye un plan de hosting web en Ecuador</h3>
+            <p>Segun el plan: cPanel, correo, bases de datos, SSL y recursos de almacenamiento para tu sitio.</p>
+          </article>
+          <article class="card">
+            <h3>Cuando conviene migrar desde otro proveedor</h3>
+            <p>Cuando requieres mejor soporte local, mas estabilidad o una oferta con migracion asistida.</p>
+          </article>
+          <article class="card">
+            <h3>Hosting compartido o VPS</h3>
+            <p>Compartido para proyectos iniciales; VPS para aplicaciones con mayor consumo de CPU y RAM.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="final-cta">
+      <div class="container cta-wrap">
+        <h2 id="final-cta" class="h2">Listo para lanzar tu proyecto en Ecuador</h2>
+        <p class="lead">Compara planes, consulta precios y recibe apoyo para migrar sin friccion.</p>
+          <a class="btn btn--primary btn--lg" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Ver planes y contratar</a>
+        <a class="btn btn--secondary btn--lg" href="/transferencia-gratis">Solicitar migracion gratis</a>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="rel-heading">
+      <div class="container">
+        <h2 id="rel-heading" class="h2">Servicios relacionados</h2>
+        <div class="card-grid">
+          <a class="card" href="/hosting-wordpress-ecuador"><strong>Hosting WordPress Ecuador</strong><p>Entorno optimizado para WordPress y WooCommerce.</p></a>
+          <a class="card" href="/reseller-hosting-ecuador"><strong>Reseller hosting Ecuador</strong><p>Planes para agencias y revendedores con cPanel.</p></a>
+          <a class="card" href="/vps-ecuador"><strong>Servidor VPS Ecuador</strong><p>Mayor control y recursos para aplicaciones exigentes.</p></a>
+          <a class="card" href="/registro-dominios-ecuador"><strong>Registro de dominios Ecuador</strong><p>Dominios .ec, .com y mas extensiones.</p></a>
+        </div>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1.1fr 0.9fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+    background: var(--color-white);
+  }
+
+  .actions {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .card {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .card p {
+    margin: 0.5rem 0 0;
+    color: var(--color-text-muted);
+  }
+
+  .faq-grid {
+    display: grid;
+    gap: 1rem;
+    margin-top: 0.8rem;
+  }
+
+  @media (min-width: 900px) {
+    .faq-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .cta-wrap {
+    text-align: center;
+  }
+
+  .cta-wrap .btn {
+    margin: 0.35rem;
+  }
+</style>

@@ -1,0 +1,76 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Transferencia de hosting gratis en Ecuador"
+  description="Transfiere tu sitio a Tramahosting con migracion gratis. Servicio de hosting en Ecuador con soporte local en espanol."
+  canonicalPath="/transferencia-gratis"
+>
+  <article>
+    <section class="section section--white">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Migracion sin costo</p>
+          <h1 class="h1">Transfiere tu sitio a otro hosting en Ecuador, gratis</h1>
+          <p class="lead">
+            Si vienes desde otro proveedor compatible, te ayudamos a migrar archivos, base de datos y cuentas
+            clave para reducir tiempos de inactividad.
+          </p>
+          <h2 class="h2" style="font-size: 1.4rem; margin-top: 1.25rem">Como funciona</h2>
+          <ol style="color: var(--color-text-muted); line-height: 1.65">
+            <li>Contrata tu nuevo plan de hosting en Tramahosting.</li>
+            <li>Comparte accesos tecnicos seguros desde WHMCS.</li>
+            <li>Coordinamos la migracion y validacion final contigo.</li>
+          </ol>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.25rem">
+            <a class="btn btn--primary" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Solicitar migracion gratis</a>
+            <a class="btn btn--secondary" href="/alojamiento-web-ecuador">Ver planes de hosting</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/migracion-hosting.svg" alt="Proceso de migracion gratis de hosting en Ecuador" width="1200" height="720" loading="eager" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container container--narrow cta-panel">
+        <h2 class="h2">Empieza hoy tu migracion de hosting sin costo</h2>
+        <p>Activa tu plan y coordina la transferencia con el equipo tecnico de Tramahosting.</p>
+        <a class="btn btn--primary btn--lg" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Iniciar migracion</a>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.95fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+
+  .cta-panel {
+    text-align: center;
+  }
+
+  .cta-panel p {
+    color: var(--color-text-muted);
+    margin-bottom: 1rem;
+  }
+</style>

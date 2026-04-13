@@ -1,0 +1,75 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Registro de dominios Ecuador: .ec y .com"
+  description="Registro de dominios Ecuador para .ec, .com y mas extensiones. Consulta disponibilidad, precios y renovaciones desde el area de clientes."
+  canonicalPath="/registro-dominios-ecuador"
+>
+  <article>
+    <section class="section section--white">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Dominios Ecuador</p>
+          <h1 class="h1">Registro de dominios en Ecuador: .ec, .com y mas</h1>
+          <p class="lead">
+            Protege tu marca con un dominio facil de recordar. Puedes registrar, renovar o transferir dominios
+            desde nuestra area de clientes con gestion de DNS.
+          </p>
+          <ul class="check-list" style="margin: 1rem 0 1.5rem">
+            <li>Dominio .ec para enfoque local en Ecuador.</li>
+            <li>Extensiones globales como .com, .net, .org y mas.</li>
+            <li>Administracion de DNS y renovaciones en una sola plataforma.</li>
+          </ul>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+            <a class="btn btn--primary" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Buscar dominio</a>
+            <a class="btn btn--secondary" href="/dominios">Ver guia de dominios</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/dominios-ecuador.svg" alt="Registro de dominios .ec y .com en Ecuador" width="1200" height="720" loading="eager" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container container--narrow cta-panel">
+        <h2 class="h2">Asegura tu dominio antes que tu competencia</h2>
+        <p>Consulta disponibilidad de dominio .ec y extensiones globales con renovacion centralizada.</p>
+        <a class="btn btn--primary btn--lg" href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer">Revisar disponibilidad</a>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.95fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+
+  .cta-panel {
+    text-align: center;
+  }
+
+  .cta-panel p {
+    color: var(--color-text-muted);
+    margin-bottom: 1rem;
+  }
+</style>

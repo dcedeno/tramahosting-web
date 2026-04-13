@@ -1,0 +1,56 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Hosting Guayaquil y alojamiento web local"
+  description="Hosting Guayaquil con soporte en espanol, planes para pymes y ecommerce, y migracion gratis con Tramahosting."
+  canonicalPath="/hosting-guayaquil"
+>
+  <article>
+    <section class="section section--white">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="h1">Hosting en Guayaquil con soporte local</h1>
+          <p class="lead">
+            Si tu negocio opera en Guayaquil, necesitas un proveedor de alojamiento web Ecuador con atencion
+            cercana y tiempos de respuesta claros.
+          </p>
+          <p style="color: var(--color-text-muted)">
+            Tramahosting acompana a empresas y emprendedores de Guayaquil con hosting compartido, WordPress,
+            reseller y VPS, ademas de registro de dominios y migracion gratis.
+          </p>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap">
+            <a class="btn btn--primary" href="/alojamiento-web-ecuador">Ver planes de hosting</a>
+            <a class="btn btn--secondary" href="/contacto">Hablar con un asesor</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="/images/seo/hosting-ecuador.svg" alt="Alojamiento web para empresas en Guayaquil" width="1200" height="720" loading="eager" />
+        </figure>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .hero-grid {
+    display: grid;
+    gap: 1.4rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .hero-grid {
+      grid-template-columns: 1fr 0.95fr;
+    }
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+</style>
