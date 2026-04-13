@@ -1,0 +1,61 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Empresa — Tramahosting Ecuador"
+  description="Tramahosting es una empresa de web hosting en Ecuador, fundada en 2005. Hosting, dominios y soporte con enfoque regional."
+  canonicalPath="/empresa"
+>
+  <article class="section section--white">
+    <div class="container article">
+      <header class="article__head">
+        <p class="eyebrow">Compañía</p>
+        <h1 class="h1">Sobre Tramahosting</h1>
+        <p class="lead" style="max-width: 52ch">
+          Empresa ecuatoriana dedicada a hospedaje web y servicios relacionados. Priorizamos la relación
+          con el cliente y la continuidad del servicio.
+        </p>
+      </header>
+
+      <div class="prose">
+        <p>
+          Tramahosting fue fundada en <strong>diciembre de 2005</strong> y opera enfocada en el mercado
+          ecuatoriano. Trabajamos hosting compartido, revendedor, VPS, semi-dedicado y servidores dedicados,
+          además de registro de dominios — con canales claros para administrar contratos y soporte.
+        </p>
+        <p>
+          El sitio corporativo histórico evolucionó desde los estándares web de principios de los 2000;
+          esta versión prioriza <strong>rendimiento, accesibilidad móvil y SEO local</strong> para quienes
+          buscan proveedor de hosting en Ecuador.
+        </p>
+        <p>
+          Para soporte y facturación utilizamos <strong>WHMCS</strong> en
+          <a href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer"
+            >tramahosting.com/soporte</a
+          >, donde los clientes acceden a tickets, facturas y pedidos.
+        </p>
+      </div>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .article__head {
+    margin-bottom: 1.5rem;
+  }
+
+  .prose {
+    max-width: 42rem;
+  }
+
+  .prose p {
+    color: var(--color-text-muted);
+    margin: 0 0 1rem;
+    font-size: 1.0625rem;
+  }
+
+  .prose p:last-child {
+    margin-bottom: 0;
+  }
+</style>

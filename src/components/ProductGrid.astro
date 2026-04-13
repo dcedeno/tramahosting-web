@@ -1,0 +1,144 @@
+---
+type Product = {
+  badge?: string;
+  title: string;
+  blurb: string;
+  fromLabel: string;
+  href: string;
+  cta: string;
+};
+
+const products: Product[] = [
+  {
+    badge: 'Popular',
+    title: 'Hosting compartido',
+    blurb: 'Ideal para sitios personales, PyME y WordPress. Almacenamiento y correo según plan, sobre entorno optimizado.',
+    fromLabel: 'Tarifas por plan · sin sorpresas',
+    href: '/hosting#hosting-compartido',
+    cta: 'Ver planes',
+  },
+  {
+    title: 'Hosting revendedor',
+    blurb: 'Vende hosting bajo tu marca con cuentas cPanel para tus clientes y facturación organizada.',
+    fromLabel: 'Paquetes para agencias y revendedores',
+    href: '/hosting#revendedor',
+    cta: 'Ver revendedor',
+  },
+  {
+    title: 'Servidores VPS',
+    blurb: 'Recursos dedicados, escalables, con flexibilidad para servicios web y aplicaciones exigentes.',
+    fromLabel: 'Configuraciones bajo demanda',
+    href: '/hosting#vps',
+    cta: 'Ver VPS',
+  },
+  {
+    title: 'Semi-dedicado',
+    blurb: 'Más CPU y RAM garantizados que en compartido, sin administrar un servidor completo.',
+    fromLabel: 'Paso intermedio hacia infra dedicada',
+    href: '/hosting#semi-dedicado',
+    cta: 'Ver semi-dedicado',
+  },
+  {
+    title: 'Servidores dedicados',
+    blurb: 'Hardware exclusivo para cargas altas, cumplimiento o aplicaciones que requieren aislamiento total.',
+    fromLabel: 'Cotización según especificación',
+    href: '/hosting#dedicados',
+    cta: 'Ver dedicados',
+  },
+  {
+    title: 'Dominios',
+    blurb: '.com, .net, .org, .info, .com.ec, .ec y más. Registro, renovación y DNS en un solo lugar.',
+    fromLabel: 'Precios por extensión en el área de clientes',
+    href: '/dominios',
+    cta: 'Registrar dominio',
+  },
+];
+---
+
+<section class="section section--white" aria-labelledby="products-heading">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Productos</p>
+      <h2 id="products-heading" class="h2">Una solución de alojamiento para cada etapa</h2>
+      <p class="lead">
+        Elija la plataforma que mejor encaje con su tráfico, presupuesto y nivel de control — con el mismo
+        equipo de soporte en Ecuador.
+      </p>
+    </div>
+    <div class="card-grid product-grid">
+      {
+        products.map((p) => (
+          <article class:list={['product-card', 'card', p.badge && 'product-card--featured']}>
+            {p.badge && <span class="product-card__badge">{p.badge}</span>}
+            <h3 class="product-card__title">{p.title}</h3>
+            <p class="product-card__blurb">{p.blurb}</p>
+            <p class="product-card__from">{p.fromLabel}</p>
+            <a class="btn btn--secondary product-card__btn" href={p.href}>
+              {p.cta}
+            </a>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .product-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1.5rem;
+    min-height: 100%;
+  }
+
+  .product-card--featured {
+    border-color: color-mix(in srgb, var(--color-secondary-container) 50%, var(--color-border));
+    box-shadow: 0 8px 32px rgba(45, 188, 254, 0.15);
+  }
+
+  .product-card__badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 0.6875rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-on-secondary-container);
+    background: var(--color-secondary-container);
+    padding: 0.28rem 0.55rem;
+    border-radius: 6px;
+  }
+
+  .product-card__title {
+    margin: 0 0 0.6rem;
+    font-size: 1.25rem;
+    color: var(--color-navy);
+    padding-right: 4rem;
+  }
+
+  .product-card--featured .product-card__title {
+    padding-right: 5rem;
+  }
+
+  .product-card__blurb {
+    flex: 1;
+    margin: 0 0 1rem;
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.55;
+  }
+
+  .product-card__from {
+    margin: 0 0 1.15rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-navy-soft);
+  }
+
+  .product-card__btn {
+    align-self: flex-start;
+    margin-top: auto;
+  }
+</style>

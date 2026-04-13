@@ -1,0 +1,54 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Términos de uso"
+  description="Términos de uso del sitio web Tramahosting. Condiciones generales de acceso a la información pública."
+  canonicalPath="/terminos"
+>
+  <article class="section section--white">
+    <div class="container legal">
+      <h1 class="h1">Términos de uso</h1>
+      <p class="legal__updated">Última actualización: 2 de abril de 2026</p>
+      <div class="prose">
+        <p>
+          El acceso y uso de este sitio implica la aceptación de estos términos. El contenido informativo
+          puede modificarse; los servicios contratados se regirán por los acuerdos comerciales y las
+          condiciones del panel de clientes WHMCS.
+        </p>
+        <h2 class="h2" style="font-size: 1.25rem">Propiedad intelectual</h2>
+        <p>
+          Marcas, logotipos y textos son propiedad de Tramahosting o de sus licenciantes. Queda prohibida
+          la reproducción no autorizada con fines comerciales.
+        </p>
+        <h2 class="h2" style="font-size: 1.25rem">Enlaces externos</h2>
+        <p>
+          Puede haber enlaces al área de clientes y a otros sitios. No nos responsabilizamos del contenido
+          ajeno fuera de nuestro control.
+        </p>
+      </div>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .legal {
+    max-width: 42rem;
+  }
+
+  .legal__updated {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    margin: -0.5rem 0 1.5rem;
+  }
+
+  .prose p {
+    color: var(--color-text-muted);
+    margin: 0 0 1rem;
+  }
+
+  .prose h2 {
+    margin: 1.5rem 0 0.75rem;
+  }
+</style>

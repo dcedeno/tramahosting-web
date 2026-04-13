@@ -1,0 +1,60 @@
+---
+const faqs: { q: string; a: string }[] = [
+  {
+    q: '¿Qué es el alojamiento web?',
+    a: 'Es el servicio que guarda los archivos de su sitio, correo y bases de datos en servidores conectados a Internet para que su dominio muestre el contenido al público 24/7.',
+  },
+  {
+    q: '¿Puedo trasladar mi sitio desde otro proveedor?',
+    a: 'Sí. Según su caso, podemos guiarle o ejecutar migraciones compatibles (por ejemplo entre cuentas cPanel). Abra un ticket desde su área de clientes en /soporte con los accesos necesarios.',
+  },
+  {
+    q: '¿Cuál es la diferencia entre dominio y hosting?',
+    a: 'El dominio es la dirección (ej. empresa.ec). El hosting es el espacio y la potencia del servidor donde vive el sitio y el correo. Para publicar necesita ambos, que pueden estar en Tramahosting.',
+  },
+  {
+    q: '¿Qué panel de control incluye hosting compartido?',
+    a: 'Nuestras líneas habituales incluyen cPanel para gestionar archivos, dominios, correo, bases de datos y certificados, salvo que un plan específico indique lo contrario en su descripción.',
+  },
+  {
+    q: '¿Puedo contactar soporte si aún no soy cliente?',
+    a: 'Puede escribirnos vía la sección Contacto de este sitio. Clientes con cuenta activa gestionan prioridad y historial en WHMCS bajo /soporte.',
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
+    },
+  })),
+};
+---
+
+<section class="section" aria-labelledby="faq-heading">
+  <div class="container container--narrow">
+    <div class="section-head">
+      <p class="eyebrow">Ayuda rápida</p>
+      <h2 id="faq-heading" class="h2">Preguntas frecuentes</h2>
+      <p class="lead">Respuestas breves. Para casos puntuos, abra un ticket en el área de clientes.</p>
+    </div>
+    <div class="faq">
+      {
+        faqs.map((item) => (
+          <details>
+            <summary>{item.q}</summary>
+            <div class="faq__body">
+              <p>{item.a}</p>
+            </div>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</section>

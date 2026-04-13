@@ -1,0 +1,246 @@
+---
+const nav = [
+  { href: '/', label: 'Inicio' },
+  { href: '/hosting', label: 'Hosting' },
+  { href: '/dominios', label: 'Dominios' },
+  { href: '/empresa', label: 'Empresa' },
+  { href: '/contacto', label: 'Contacto' },
+];
+
+const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
+
+<header class="header">
+  <div class="header__inner container">
+    <a class="header__brand" href="/" aria-label="Tramahosting — inicio">
+      <img
+        src="/images/tramahosting-logo.jpg"
+        alt="Tramahosting — hosting web Ecuador"
+        width="400"
+        height="90"
+        loading="eager"
+        fetchpriority="high"
+      />
+    </a>
+
+    <button
+      type="button"
+      class="header__menu-btn"
+      aria-expanded="false"
+      aria-controls="main-nav"
+      data-nav-toggle
+    >
+      <span class="sr-only">Abrir menú</span>
+      <span class="header__burger" aria-hidden="true"></span>
+    </button>
+
+    <nav id="main-nav" class="header__nav" aria-label="Principal" data-nav>
+      <ul class="header__list">
+        {
+          nav.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class:list={['header__link', { 'is-active': current === item.href }]}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <a
+            class="header__cta btn btn--primary"
+            href="https://www.tramahosting.com/soporte"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Área de clientes
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('[data-nav-toggle]');
+  const nav = document.querySelector<HTMLElement>('[data-nav]');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach((a) => {
+      a.addEventListener('click', () => {
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+</script>
+
+<style>
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: color-mix(in srgb, var(--color-white) 88%, transparent);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: 0 1px 0 rgba(0, 0, 60, 0.05);
+  }
+
+  .header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: var(--header-h);
+    padding-block: 0.5rem;
+  }
+
+  .header__brand img {
+    width: auto;
+    max-height: 48px;
+  }
+
+  @media (min-width: 640px) {
+    .header__brand img {
+      max-height: 56px;
+    }
+  }
+
+  .header__menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: var(--tap-min);
+    min-height: var(--tap-min);
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    border-radius: var(--radius);
+  }
+
+  .header__menu-btn:focus-visible {
+    outline: 2px solid var(--color-cyan);
+    outline-offset: 2px;
+  }
+
+  @media (min-width: 960px) {
+    .header__menu-btn {
+      display: none;
+    }
+  }
+
+  .header__burger {
+    display: block;
+    width: 1.5rem;
+    height: 2px;
+    background: var(--color-navy);
+    position: relative;
+    border-radius: 1px;
+  }
+
+  .header__burger::before,
+  .header__burger::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--color-navy);
+    border-radius: 1px;
+  }
+
+  .header__burger::before {
+    top: -7px;
+  }
+
+  .header__burger::after {
+    top: 7px;
+  }
+
+  .header__nav {
+    position: fixed;
+    inset: var(--header-h) 0 auto 0;
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+    padding: 1rem;
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.2s ease, opacity 0.2s ease, visibility 0.2s;
+  }
+
+  .header__nav.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  @media (min-width: 960px) {
+    .header__nav {
+      position: static;
+      inset: auto;
+      padding: 0;
+      transform: none;
+      opacity: 1;
+      visibility: visible;
+      background: transparent;
+      border: 0;
+    }
+  }
+
+  .header__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  @media (min-width: 960px) {
+    .header__list {
+      flex-direction: row;
+      align-items: center;
+      gap: 0.5rem;
+    }
+  }
+
+  .header__link {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap-min);
+    padding: 0.25rem 0.75rem;
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: var(--radius);
+  }
+
+  .header__link:hover {
+    color: var(--color-primary-container);
+    text-decoration: none;
+  }
+
+  .header__link.is-active {
+    color: var(--color-primary);
+    background: color-mix(in srgb, var(--color-secondary-container) 22%, transparent);
+  }
+
+  .header__cta {
+    margin-top: 0.5rem;
+  }
+
+  @media (min-width: 960px) {
+    .header__cta {
+      margin-top: 0;
+      margin-left: 0.25rem;
+    }
+  }
+</style>

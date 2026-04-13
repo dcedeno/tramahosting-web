@@ -1,0 +1,56 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Política de privacidad"
+  description="Política de privacidad de Tramahosting Ecuador. Información sobre uso de datos en el sitio web y servicios de hosting."
+  canonicalPath="/privacidad"
+>
+  <article class="section section--white">
+    <div class="container legal">
+      <h1 class="h1">Política de privacidad</h1>
+      <p class="legal__updated">Última actualización: 2 de abril de 2026</p>
+      <div class="prose">
+        <p>
+          Esta política describe el tratamiento general de la información en el sitio público de
+          Tramahosting. El registro detallado de datos personales asociados a contratos y facturación se
+          rige por los términos del servicio y por la plataforma <strong>WHMCS</strong> utilizada en
+          <a href="https://www.tramahosting.com/soporte">tramahosting.com/soporte</a>.
+        </p>
+        <h2 class="h2" style="font-size: 1.25rem">Datos que recopilamos en el sitio</h2>
+        <p>
+          El sitio estático puede registrar datos técnicos habituales (dirección IP, tipo de navegador)
+          mediante el proveedor de hosting o analítica que configures en producción. No incluimos por
+          defecto cookies de terceros en esta plantilla.
+        </p>
+        <h2 class="h2" style="font-size: 1.25rem">Contacto</h2>
+        <p>
+          Para ejercer derechos de privacidad o consultas, utiliza los canales indicados en tu contrato o
+          en la sección <a href="/contacto">Contacto</a>.
+        </p>
+      </div>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .legal {
+    max-width: 42rem;
+  }
+
+  .legal__updated {
+    color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    margin: -0.5rem 0 1.5rem;
+  }
+
+  .prose p {
+    color: var(--color-text-muted);
+    margin: 0 0 1rem;
+  }
+
+  .prose h2 {
+    margin: 1.5rem 0 0.75rem;
+  }
+</style>

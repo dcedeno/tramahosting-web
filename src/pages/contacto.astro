@@ -1,0 +1,69 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Contacto — Tramahosting Ecuador"
+  description="Contacta a Tramahosting para consultas de hosting web y dominios en Ecuador. Soporte para clientes vía WHMCS en tramahosting.com/soporte."
+  canonicalPath="/contacto"
+>
+  <article class="section section--white">
+    <div class="container contact">
+      <header class="article__head">
+        <p class="eyebrow">Estamos para ayudarte</p>
+        <h1 class="h1">Contacto</h1>
+        <p class="lead" style="max-width: 46ch">
+          Clientes activos: usa el centro de soporte WHMCS para tickets con prioridad. Para nuevas
+          consultas comerciales, utiliza los datos publicados en tu correspondencia con la empresa.
+        </p>
+      </header>
+
+      <div class="contact__grid">
+        <div class="card">
+          <h2 class="h2" style="font-size: 1.125rem">Soporte y facturación (clientes)</h2>
+          <p>
+            Accede a
+            <a href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer"
+              ><strong>tramahosting.com/soporte</strong></a
+            >
+            para iniciar sesión en WHMCS: facturas, servicios y departamentos de soporte.
+          </p>
+        </div>
+        <div class="card">
+          <h2 class="h2" style="font-size: 1.125rem">Formulario web</h2>
+          <p>
+            Puedes enlazar aquí tu formulario de contacto o correo corporativo cuando lo definas en
+            despliegue. Este sitio estático deja el espacio listo para integrar un endpoint o mailto.
+          </p>
+          <p class="contact__hint">
+            Ejemplo:
+            <a class="btn btn--secondary" href="mailto:info@tramahosting.com?subject=Consulta%20web"
+              >Enviar correo</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .article__head {
+    margin-bottom: 1.5rem;
+  }
+
+  .contact__grid {
+    display: grid;
+    gap: 1rem;
+  }
+
+  @media (min-width: 720px) {
+    .contact__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .contact__hint {
+    margin: 1rem 0 0;
+  }
+</style>

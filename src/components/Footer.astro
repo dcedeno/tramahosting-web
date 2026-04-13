@@ -1,0 +1,143 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="footer__inner container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <strong class="footer__name">Tramahosting</strong>
+        <p class="footer__tag">Web hosting en Ecuador desde 2005.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h2 class="footer__h">Servicios</h2>
+          <ul class="footer__list">
+            <li><a href="/hosting">Planes de hosting</a></li>
+            <li><a href="/hosting#vps">VPS y dedicados</a></li>
+            <li><a href="/dominios">Dominios</a></li>
+            <li>
+              <a href="https://www.tramahosting.com/soporte" target="_blank" rel="noopener noreferrer"
+                >Área de clientes (WHMCS)</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h">Empresa</h2>
+          <ul class="footer__list">
+            <li><a href="/empresa">Quiénes somos</a></li>
+            <li><a href="/contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">
+        © {year} Tramahosting. Hosting web y dominios en Ecuador.
+      </p>
+      <p class="footer__legal">
+        <a href="/privacidad">Política de privacidad</a>
+        ·
+        <a href="/terminos">Términos de uso</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--color-navy);
+    color: rgba(255, 255, 255, 0.88);
+    padding-block: clamp(2rem, 5vw, 3rem);
+    margin-top: auto;
+  }
+
+  .footer a {
+    color: var(--color-secondary-container);
+    text-decoration: none;
+  }
+
+  .footer a:hover {
+    text-decoration: underline;
+    color: color-mix(in srgb, var(--color-secondary-container) 88%, white);
+  }
+
+  .footer__top {
+    display: grid;
+    gap: 2rem;
+  }
+
+  @media (min-width: 720px) {
+    .footer__top {
+      grid-template-columns: 1fr 1.2fr;
+      align-items: start;
+    }
+  }
+
+  .footer__name {
+    display: block;
+    font-size: 1.25rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .footer__tag {
+    margin: 0;
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.75);
+    max-width: 28ch;
+  }
+
+  .footer__cols {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 480px) {
+    .footer__cols {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .footer__h {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0 0 0.75rem;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .footer__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.9375rem;
+  }
+
+  .footer__bottom {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  @media (min-width: 640px) {
+    .footer__bottom {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  .footer__copy,
+  .footer__legal {
+    margin: 0;
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.65);
+  }
+</style>

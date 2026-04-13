@@ -1,0 +1,225 @@
+---
+const WHMCS = 'https://www.tramahosting.com/soporte';
+
+const bullets = [
+  'Rápido, estable y pensado para producción',
+  'WordPress y centenares de apps con instalación asistida (Softaculous)',
+  'Compromiso de disponibilidad acorde a cada plan',
+  "Certificados SSL con Let's Encrypt (según configuración del servidor)",
+  'cPanel incluido en hosting compartido, revendedor y afines',
+  'Copias y herramientas habituales de administración',
+  'Migraciones asistidas cuando vienes de otro proveedor compatible',
+  'Facturación y tickets centralizados en tu área de clientes (WHMCS)',
+];
+---
+
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="hero__pill">
+        <svg class="hero__pill-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"
+          ></path>
+        </svg>
+        Infraestructura regional en Ecuador
+      </p>
+      <h1 id="hero-heading" class="h1 hero__title">
+        Hosting que <span class="hero__accent">eleva</span> tu presencia en línea
+      </h1>
+      <p class="lead hero__lead">
+        Alojamiento compartido, revendedor, servidores virtuales y dedicados, además de dominios
+        <strong>.com</strong>, <strong>.ec</strong> y más. Empresa ecuatoriana con enfoque en soporte
+        cercano y herramientas que ya conoces.
+      </p>
+      <div class="hero__price">
+        <span class="hero__price-label">Tarifas transparentes</span>
+        <p class="hero__price-text">
+          Consulta precios vigentes y contrata en línea desde
+          <a href={WHMCS} target="_blank" rel="noopener noreferrer">tu cuenta en /soporte</a>.
+        </p>
+      </div>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg hero__btn-solid" href="/hosting">Ver planes y productos</a>
+        <a class="btn btn--outline-light btn--lg" href="/hosting#comparar">Comparar soluciones</a>
+      </div>
+    </div>
+    <div class="hero__panel">
+      <p class="hero__panel-title">Por qué elegir Tramahosting</p>
+      <ul class="check-list hero__checks">
+        {bullets.map((t) => <li>{t}</li>)}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    padding-block: clamp(3rem, 10vw, 5.5rem);
+    overflow: hidden;
+    color: var(--color-on-primary);
+  }
+
+  .hero__bg {
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-hero);
+    pointer-events: none;
+  }
+
+  .hero__bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 55% 45% at 100% 0%, rgba(45, 188, 254, 0.18), transparent 55%),
+      radial-gradient(ellipse 40% 50% at 0% 100%, rgba(0, 0, 128, 0.45), transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero__inner {
+    position: relative;
+    display: grid;
+    gap: 2rem;
+    align-items: start;
+  }
+
+  @media (min-width: 960px) {
+    .hero__inner {
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 3rem;
+      align-items: center;
+    }
+  }
+
+  .hero__pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: fit-content;
+    margin: 0 0 1rem;
+    padding: 0.35rem 1rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-secondary-container);
+    background: color-mix(in srgb, var(--color-secondary-container) 18%, transparent);
+    border-radius: var(--radius-pill);
+  }
+
+  .hero__pill-icon {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    opacity: 0.95;
+  }
+
+  .hero__title {
+    max-width: 16ch;
+    color: var(--color-on-primary);
+  }
+
+  @media (min-width: 640px) {
+    .hero__title {
+      max-width: 22ch;
+    }
+  }
+
+  .hero__accent {
+    color: var(--color-secondary-container);
+  }
+
+  .hero__lead {
+    max-width: 52ch;
+    color: var(--color-on-primary-container);
+  }
+
+  .hero__lead strong {
+    color: var(--color-on-primary);
+    font-weight: 700;
+  }
+
+  .hero__price {
+    background: color-mix(in srgb, white 10%, transparent);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius);
+    padding: 1rem 1.15rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .hero__price-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 0.35rem;
+  }
+
+  .hero__price-text {
+    margin: 0;
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.92);
+    line-height: 1.5;
+  }
+
+  .hero__price-text a {
+    color: var(--color-secondary-container);
+    font-weight: 600;
+  }
+
+  .hero__price-text a:hover {
+    color: white;
+  }
+
+  .hero__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  @media (min-width: 520px) {
+    .hero__actions {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  }
+
+  .hero__btn-solid {
+    background: var(--color-on-primary);
+    color: var(--color-primary);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .hero__btn-solid:hover {
+    background: var(--color-surface-low);
+    color: var(--color-primary);
+    transform: translateY(-1px);
+  }
+
+  .hero__panel {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem 1.5rem;
+    box-shadow: var(--shadow-hover);
+    border: 1px solid var(--color-border);
+  }
+
+  .hero__panel-title {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-primary);
+  }
+
+  .hero__checks {
+    gap: 0.55rem;
+  }
+
+  .hero__checks li {
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+</style>

@@ -1,0 +1,131 @@
+---
+import Layout from '@/layouts/Layout.astro';
+
+const WHMCS = 'https://www.tramahosting.com/soporte';
+
+const tlds = [
+  { ext: '.com', note: 'Uso global, marcas y proyectos internacionales' },
+  { ext: '.net', note: 'Ideal para infraestructura y proyectos técnicos' },
+  { ext: '.org', note: 'Asociaciones, fundaciones y comunidades' },
+  { ext: '.info', note: 'Sitios informativos y directorios' },
+  { ext: '.com.ec', note: 'Presencia comercial en Ecuador' },
+  { ext: '.ec', note: 'Dominio nacional corto y memorable' },
+];
+---
+
+<Layout
+  title="Registro de dominios .com, .ec y más"
+  description="Registre y renueve dominios .com, .net, .org, .info, .com.ec y .ec con Tramahosting. Gestión de DNS y renovaciones vía WHMCS."
+  canonicalPath="/dominios"
+>
+  <article>
+    <section class="section section--white dom-hero" aria-labelledby="dom-heading">
+      <div class="container">
+        <p class="eyebrow">Presencia en línea</p>
+        <h1 id="dom-heading" class="h1">Todo comienza con un gran dominio</h1>
+        <p class="lead dom-hero__lead">
+          Un nombre claro ayuda a que lo encuentren en Google, en tarjetas y en redes. Registre o transfiera
+          extensiones globales y ecuatorianas; el precio por TLD y la disponibilidad están en tiempo real en
+          su
+          <a href={WHMCS} target="_blank" rel="noopener noreferrer">área de clientes</a>.
+        </p>
+        <a class="btn btn--primary btn--lg" href={WHMCS} target="_blank" rel="noopener noreferrer">
+          Buscar dominio ahora
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="tld-heading">
+      <div class="container">
+        <h2 id="tld-heading" class="h2" style="margin-bottom: 0.5rem">Extensiones destacadas</h2>
+        <p class="lead" style="max-width: 48ch; margin-bottom: 1.5rem">
+          Elija la terminación que mejor comunique su actividad. Puede combinar varios dominios apuntando al
+          mismo sitio o a landings específicas.
+        </p>
+        <div class="tld-grid">
+          {
+            tlds.map((t) => (
+              <article class="tld-card">
+                <span class="tld-card__ext">{t.ext}</span>
+                <p class="tld-card__note">{t.note}</p>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="dns-heading">
+      <div class="container container--narrow">
+        <h2 id="dns-heading" class="h2">DNS y ciclo de vida</h2>
+        <ul class="check-list" style="margin-bottom: 1.25rem">
+          <li>Gestión de registros A, AAAA, CNAME, MX, TXT y SRV según políticas del TLD.</li>
+          <li>Renovaciones automáticas configurables desde WHMCS para reducir caducidades accidentales.</li>
+          <li>Transferencias entrantes y salientes siguiendo códigos EPP y períodos de bloqueo del registro.</li>
+        </ul>
+        <p class="muted">
+          ¿Primera vez registrando? Nuestro equipo puede orientarle sobre verificación y requisitos de
+          ciertas extensiones .ec según normativa vigente del NIC Ecuador.
+        </p>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .dom-hero__lead {
+    max-width: 50ch;
+  }
+
+  .dom-hero__lead a {
+    font-weight: 600;
+  }
+
+  .tld-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 560px) {
+    .tld-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 960px) {
+    .tld-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .tld-card {
+    background: var(--color-white);
+    border-radius: var(--radius);
+    padding: 1.35rem 1.25rem;
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow);
+  }
+
+  .tld-card__ext {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--color-navy);
+    margin-bottom: 0.35rem;
+  }
+
+  .tld-card__note {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+  }
+
+  .muted {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+</style>

@@ -1,0 +1,252 @@
+---
+import Layout from '@/layouts/Layout.astro';
+
+const WHMCS = 'https://www.tramahosting.com/soporte';
+
+type Row = { name: string; shared: boolean; reseller: boolean; vps: boolean; semi: boolean; dedicated: boolean };
+
+const compareRows: Row[] = [
+  { name: 'cPanel / administración web', shared: true, reseller: true, vps: false, semi: true, dedicated: false },
+  { name: 'Correo y cuentas FTP habituales', shared: true, reseller: true, vps: true, semi: true, dedicated: true },
+  { name: 'Aislante de recursos tipo CloudLinux (si aplica)', shared: true, reseller: true, vps: true, semi: true, dedicated: true },
+  { name: 'Raíz / personalización de kernel', shared: false, reseller: false, vps: true, semi: false, dedicated: true },
+  { name: 'Hardware exclusivo', shared: false, reseller: false, vps: false, semi: false, dedicated: true },
+];
+
+const products = [
+  {
+    id: 'hosting-compartido',
+    title: 'Hosting compartido',
+    lede: 'La puerta de entrada más usada: sitios corporativos, blogs, WordPress y correo sobre infraestructura compartida optimizada.',
+    points: [
+      'Cuotas de disco y correo según plan contratado',
+      'Instalador de aplicaciones (p. ej. Softaculous) cuando el servidor lo incluye',
+      "SSL con Let's Encrypt en configuraciones estándar",
+      'Respaldos y restauración según política del plan',
+    ],
+  },
+  {
+    id: 'revendedor',
+    title: 'Hosting revendedor',
+    lede: 'Para agencias y emprendedores que revenden espacio con marca propia y cuentas cPanel individuales.',
+    points: [
+      'Paquetes con múltiples cuentas cPanel',
+      'White-label acorde a su modelo de negocio',
+      'Facturación y límites alineados con WHMCS',
+    ],
+  },
+  {
+    id: 'vps',
+    title: 'Servidores virtuales (VPS)',
+    lede: 'Control tipo root, escalado de CPU/RAM y flexibilidad para stacks personalizados o tráfico variable.',
+    points: [
+      'Aislamiento de recursos respecto al compartido',
+      'Ideal para API, aplicaciones medianas o varios sitios exigentes',
+      'Configuración inicial con soporte coordinado',
+    ],
+  },
+  {
+    id: 'semi-dedicado',
+    title: 'Semi-dedicado',
+    lede: 'Un punto medio con más CPU y RAM garantizados para cuentas que ya no encajan en compartido.',
+    points: [
+      'Menos vecinos ruidosos en el mismo nodo',
+      'cPanel puede incluirse según oferta',
+      'Migración asistida desde compartido cuando corresponde',
+    ],
+  },
+  {
+    id: 'dedicados',
+    title: 'Servidores dedicados',
+    lede: 'Rendimiento máximo y cumplimiento: un servidor físico para su carga, con opciones de RAID y monitoreo.',
+    points: [
+      'Recursos 100 % dedicados a su organización',
+      'Pensado para alto tráfico, bases grandes o requisitos de compliance',
+      'Propuesta según CPU, RAM, disco y canal',
+    ],
+  },
+];
+---
+
+<Layout
+  title="Planes de hosting web en Ecuador"
+  description="Hosting compartido, revendedor, VPS, semi-dedicado y servidores dedicados en Ecuador. Compare enfoques, vea características y contrate en el área de clientes WHMCS."
+  canonicalPath="/hosting"
+>
+  <article>
+    <section class="page-hero section section--white" aria-labelledby="hosting-hero">
+      <div class="container">
+        <p class="eyebrow">Productos Tramahosting</p>
+        <h1 id="hosting-hero" class="h1">Hosting y servidores para cada ambición</h1>
+        <p class="lead page-hero__lead">
+          Misma marca ecuatoriana, distintos niveles de potencia. Los precios y SKUs exactos están en
+          <a href={WHMCS} target="_blank" rel="noopener noreferrer">/soporte</a>; aquí le explicamos en qué
+          casos encaja cada familia de producto.
+        </p>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href={WHMCS} target="_blank" rel="noopener noreferrer">
+            Ver precios y contratar
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#comparar">Comparar enfoques</a>
+        </div>
+      </div>
+    </section>
+
+    {
+      products.map((p, i) => (
+        <section
+          class:list={['product-block section', i % 2 === 0 ? 'section--muted' : 'section--white']}
+          id={p.id}
+          aria-labelledby={`${p.id}-title`}
+        >
+          <div class="container product-block__inner">
+            <div class="product-block__copy">
+              <h2 id={`${p.id}-title`} class="h2">
+                {p.title}
+              </h2>
+              <p class="product-block__lede">{p.lede}</p>
+              <ul class="check-list">
+                {p.points.map((pt) => (
+                  <li>{pt}</li>
+                ))}
+              </ul>
+              <a class="btn btn--secondary" href={WHMCS} target="_blank" rel="noopener noreferrer">
+                Consultar en área de clientes
+              </a>
+            </div>
+          </div>
+        </section>
+      ))
+    }
+
+    <section class="section section--white" id="comparar" aria-labelledby="compare-heading">
+      <div class="container">
+        <h2 id="compare-heading" class="h2 section-head" style="text-align: center; margin-bottom: 0.5rem">
+          Compare de un vistazo
+        </h2>
+        <p class="lead" style="text-align: center; margin-inline: auto; max-width: 48ch; margin-bottom: 1.5rem">
+          No reemplaza el detalle del pedido, pero orienta si necesita compartido, revendedor, VPS, semi o
+          dedicado.
+        </p>
+        <div class="table-wrap">
+          <table class="compare">
+            <caption class="sr-only">Comparación de capacidades por tipo de producto</caption>
+            <thead>
+              <tr>
+                <th scope="col">Característica orientativa</th>
+                <th scope="col">Compartido</th>
+                <th scope="col">Revendedor</th>
+                <th scope="col">VPS</th>
+                <th scope="col">Semi</th>
+                <th scope="col">Dedicado</th>
+              </tr>
+            </thead>
+            <tbody>
+              {compareRows.map((row) => (
+                <tr>
+                  <th scope="row">{row.name}</th>
+                  <td>{row.shared ? '✓' : '—'}</td>
+                  <td>{row.reseller ? '✓' : '—'}</td>
+                  <td>{row.vps ? '✓' : '—'}</td>
+                  <td>{row.semi ? '✓' : '—'}</td>
+                  <td>{row.dedicated ? '✓' : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">
+          ✓ indica presencia frecuente; — puede ser opcional o no aplicar. Confirme siempre en la ficha del
+          producto al contratar.
+        </p>
+      </div>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .page-hero__lead {
+    max-width: 52ch;
+  }
+
+  .page-hero__lead a {
+    font-weight: 600;
+  }
+
+  .page-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.25rem;
+  }
+
+  .product-block__inner {
+    max-width: 44rem;
+  }
+
+  .product-block__lede {
+    font-size: 1.0625rem;
+    color: var(--color-text-muted);
+    line-height: 1.65;
+    margin: 0 0 1rem;
+  }
+
+  .product-block .check-list {
+    margin-bottom: 1.25rem;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    background: var(--color-white);
+    box-shadow: var(--shadow);
+  }
+
+  .compare {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 36rem;
+    font-size: 0.875rem;
+  }
+
+  .compare th,
+  .compare td {
+    padding: 0.75rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .compare th[scope='col'] {
+    background: var(--color-navy);
+    color: var(--color-white);
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .compare th[scope='row'] {
+    text-align: left;
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-bg);
+    max-width: 14rem;
+  }
+
+  .compare td {
+    color: var(--color-text-muted);
+    font-weight: 600;
+  }
+
+  .compare tbody tr:last-child th,
+  .compare tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .compare-note {
+    margin: 1rem 0 0;
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+  }
+</style>
